@@ -52,6 +52,11 @@ To build **the smallest working core that can be physically tested and proven**,
 
 ```text
 VANTA/
+├── docs/
+│   └── milestone3/
+│       ├── README.md            # Dec 15 working-core trial notes & 2-reviewer feedback
+│       ├── live_tank_test_demo.mp4
+│       └── *.jpg                # Benchtop rig & live COM5 dashboard photos
 ├── firmware/
 │   └── vanta_esp32/
 │       └── vanta_esp32.ino      # Active ESP32-WROOM-32 telemetry & GPIO 27 isolation firmware
@@ -106,8 +111,8 @@ python tools/serial_test.py
 
 - **Dec 10 (Check-in 2):** Public repository, Al Dhafra implementation plan, and working hardware/software core published.
 - **Dec 11–12:** Complete live water-tank calibration (`200+` clean baseline samples) and log controlled contamination trials (vegetable-oil sheen, clay turbidity, high-TDS salt, acid/base shifts, and unplugged-probe fault isolation).
-- **Dec 13–15 (Milestone 3 — Pass/Fail):** Conduct end-to-end usability and alert-verification sessions with **at least 2 real external users**, capture decision audit logs and feedback, and ship fixes before 15 December.
-- **Dec 16–19 (Final Submission):** Publish documented accuracy/latency benchmarks vs. manual sampling, user-test evidence, and a live demonstration video in this repository.
+- **Dec 13–15 (Milestone 3 — Submitted):** Conducted live ESP32 benchtop tank tests and collected signed evaluations from **2 external reviewers** (Assistant HOD & 2nd-year BSc student). Evidence, photos, live demo video, and tester findings (including turbidity probe fault quarantine) are documented in [`docs/milestone3/README.md`](docs/milestone3/README.md).
+- **Dec 16–19 (Final Submission):** Replace/recalibrate the faulty turbidity module, capture `200+` clean baseline samples to activate the 4D Isolation Forest model, run paired webcam + ESP32 trials, and publish final accuracy/latency benchmarks.
 
 ---
 

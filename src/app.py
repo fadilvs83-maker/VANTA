@@ -3128,6 +3128,7 @@ def render_live_monitoring_dashboard():
                 st.markdown("#### Phase 2 roadmap (not built)")
                 st.markdown("""
 - **Submersible frame:** Autonomous Underwater Vehicle (AUV) composite hull & vectored thrusters (`https://vanta-pl58p7.freebuff.site/`)
+- **Official website & HOPE 26:** Project organization, milestones & 7-stage vision (`https://vantaofficial.freebuff.site/`)
 - **Controller upgrade:** ESP32-S3 flight node & external 16-bit `ADS1115` I2C ADC
 - **Navigation:** Doppler Velocity Log (DVL), 9-axis IMU, hydrostatic depth hold & obstacle sonar
 - **Field infrastructure:** Oceanographic PSU salinity probe & solar offshore recharge dock

@@ -1,0 +1,32 @@
+{
+  "sample_count": 5,
+  "last_updated": "2026-11-26 00:10:00",
+  "temp_c": {
+    "mean": 24.5,
+    "std": 0.5,
+    "watch": 26.0,
+    "alert": 27.5
+  },
+  "turbidity_relative": {
+    "mean": 7.5,
+    "std": 3.0,
+    "watch": 28.0,
+    "alert": 50.0
+  },
+  "tds_ppm": {
+    "mean": 490.0,
+    "std": 25.0,
+    "watch": 580.0,
+    "alert": 700.0
+  },
+  "ph_val": {
+    "mean": 7.0,
+    "std": 0.25,
+    "watch": 8.0,
+    "alert": 8.7,
+    "watch_lower": 6.0,
+    "watch_upper": 8.0,
+    "alert_lower": 5.3,
+    "alert_upper": 8.7
+  }
+}

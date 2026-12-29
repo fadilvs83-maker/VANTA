@@ -1,0 +1,26 @@
+# Streamlit secrets (contains private API keys)
+.streamlit/secrets.toml
+
+# Python cache & compiled bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs
+*.log
+.system_generated/
+
+# Environments
+.env
+venv/
+env/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# VANTA runtime generated logs & captures
+config/evidence/
+config/decision_log.json
+config/baseline_samples.json
+config/clean_reference.jpg
